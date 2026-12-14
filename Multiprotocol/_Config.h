@@ -460,9 +460,9 @@ const PPM_Parameters PPM_prot[14*NBR_BANKS]=	{
 //	Switch	Protocol 		Sub protocol	RX_Num	Power		Auto Bind		Option	Chan Order
 /* 1 */ {PROTO_V761, V761_3CH, 0, P_HIGH, AUTOBIND, 0, 0x00000000},
 /* 2 */ {PROTO_V761, V761_4CH, 0, P_HIGH, AUTOBIND, 0, 0x00000000},
-/* 3 */ {PROTO_V761, V761_3CH, 0, P_HIGH, NO_AUTOBIND, 0, 0x00000000},
-/*	4	*/	{PROTO_AFHDS2A,	PWM_IBUS	,	2	,	P_HIGH	,	NO_AUTOBIND	,	0	,	0x00000000 },	// RX number 2
-/*	5	*/	{PROTO_AFHDS2A,	PWM_IBUS	,	3	,	P_HIGH	,	NO_AUTOBIND	,	0	,	0x00000000 },	// RX number 3
+/* 3 */ {PROTO_E016HV2, 0, 0, P_HIGH, AUTOBIND, 0, 0x00000000},
+/*	4	*/	{PROTO_V2X2, V2X2, 0, P_HIGH, AUTOBIND, 0, 0x00000000},	// RX number 2
+/*	5	*/	{PROTO_OMP, 0, 0, P_HIGH, AUTOBIND, 0, 0x00000000},	// RX number 3
 /*	6	*/	{PROTO_AFHDS2A,	PWM_IBUS	,	2	,	P_HIGH	,	NO_AUTOBIND	,	0	,	0x00000000 },	// RX number 4
 /*	7	*/	{PROTO_AFHDS2A,	PWM_IBUS	,	3	,	P_HIGH	,	NO_AUTOBIND	,	0	,	0x00000000 },	// RX number 5
 /*	8	*/	{PROTO_FUTABA,	NONE		,	0	,	P_HIGH	,	NO_AUTOBIND	,	0	,	0x00000000 },	// option=fine freq tuning
